@@ -37,6 +37,7 @@ Teléfono ◀──────────────(panel web, cada 3 segund
 | `/balance` | Cómo va la plata |
 | `/cosecha` | Cuánto ha producido la finca |
 | `/trabajos` | Qué trabajos se han hecho |
+| `/anotaciones` | Corregir o borrar una anotación |
 | `/panel` | Enlace para ver el cuaderno en la web |
 | `/finca` | Datos de la finca |
 | `/fincas` | Cambiar de finca o agregar otra |
